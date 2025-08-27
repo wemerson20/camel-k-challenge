@@ -1,0 +1,12 @@
+camel-k-api-integration
+├── src
+│   └── main
+│       └── java
+│           └── org
+│               └── example
+│                   └── routes
+│                       └── ApiRoute.java
+├── pom.xml
+├── .kamel
+│   └── settings.json
+└── README.md
